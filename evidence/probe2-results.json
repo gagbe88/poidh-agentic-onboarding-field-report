@@ -1,0 +1,367 @@
+{
+ "generated_utc": "2026-12-22T10:51:52.706321+00:00",
+ "log": [
+  {
+   "t_utc": "2026-12-22T10:51:19.566587+00:00",
+   "step": "feed raw shape",
+   "detail": "HTTP None type=NoneType keys=0 bytes=48",
+   "ms": 1769,
+   "ok": true,
+   "data": {
+    "head": "IncompleteRead: IncompleteRead(57337 bytes read)"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:19.566640+00:00",
+   "step": "feed census",
+   "detail": "0 bounties chains={} inProgress={} non-null deadline=0 total_wei=0 max_eth=0",
+   "ms": 0,
+   "ok": true,
+   "data": {
+    "count": 0,
+    "chains": {},
+    "inProgress": {},
+    "deadline_nonnull": 0,
+    "sample": [],
+    "keys": []
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:21.265602+00:00",
+   "step": "feed limit=500 census",
+   "detail": "0 items; arbitrum/351 present=False",
+   "ms": 1696,
+   "ok": true,
+   "data": {
+    "count": 0,
+    "hit": []
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:22.148980+00:00",
+   "step": "discovery body",
+   "detail": "GET https://poidh.xyz/llms.txt HTTP 200",
+   "ms": 883,
+   "ok": true,
+   "data": {
+    "url": "https://poidh.xyz/llms.txt",
+    "body": "# poidh\n\n> poidh (\"pics or it didn't happen\") is an onchain social bounty protocol where people create, fund, complete, and verify bounties using proof.\n\n## Agent resources\n\n- [poidh Agent Skill](https://poidh.xyz/skill.md): Machine-readable instructions for agents to discover, create, fund, claim, and evaluate poidh bounties.\n- [poidh Documentation](https://docs.poidh.xyz/): Protocol and product documentation.\n- [poidh GitHub](https://github.com/picsoritdidnthappen/poidh-app): Open-source application, contracts, and agent skill source.\n\n## Main application\n\n- [poidh](https://poidh.xyz/): Create, fund, discover, and complete bounties.\n"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:23.072167+00:00",
+   "step": "discovery body",
+   "detail": "GET https://indexer.poidh.xyz/swagger HTTP 200",
+   "ms": 923,
+   "ok": true,
+   "data": {
+    "url": "https://indexer.poidh.xyz/swagger",
+    "body": "\n      <!doctype html>\n      <html lang=\"en\">\n        <head>\n          <meta charset=\"utf-8\" />\n          <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n          <meta name=\"description\" content=\"SwaggerUI\" />\n          <title>SwaggerUI</title>\n        </head>\n        <body>\n          \n    <div>\n      <div id=\"swagger-ui\"></div>\n      <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/swagger-ui-dist/swagger-ui.css\" />\n      <script src=\"https://cdn.jsdelivr.net/npm/swagger-ui-dist/swagger-ui-bundle.js\" crossorigin=\"anonymous\"></script>\n      <script>\n        window.onload = () => {\n          window.ui = SwaggerUIBundle({\n            dom_id: '#swagger-ui',url: '/openapi/doc',\n          })\n        }\n      </script>\n    </div>\n  \n        </body>\n      </html>\n    "
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:24.068558+00:00",
+   "step": "mcp initialize (retry, timed)",
+   "detail": "HTTP None 46 bytes ctype=None",
+   "ms": 996,
+   "ok": false,
+   "data": {
+    "status": null,
+    "raw_head": "IncompleteRead: IncompleteRead(444 bytes read)"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:25.377863+00:00",
+   "step": "mcp tools/list raw",
+   "detail": "HTTP None 44 bytes ctype=None",
+   "ms": 1309,
+   "ok": false,
+   "data": {
+    "status": null,
+    "raw_head": "IncompleteRead: IncompleteRead(0 bytes read)"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:25.378012+00:00",
+   "step": "mcp tools parsed",
+   "detail": "0 tools []",
+   "ms": 0,
+   "ok": false,
+   "data": {
+    "schemas": {}
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:27.094605+00:00",
+   "step": "mcp find_bounties {}",
+   "detail": "HTTP None 44 bytes ctype=None",
+   "ms": 1716,
+   "ok": false,
+   "data": {
+    "status": null,
+    "raw_head": "IncompleteRead: IncompleteRead(0 bytes read)"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:28.065262+00:00",
+   "step": "mcp get_bounty arbitrum/351",
+   "detail": "HTTP 200 188 bytes ctype=application/json",
+   "ms": 970,
+   "ok": true,
+   "data": {
+    "status": 200,
+    "raw_head": "{\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"MCP error -32602: Input validation error: Invalid arguments for tool get_bounty: Invalid input at id\"}],\"isError\":true},\"jsonrpc\":\"2.0\",\"id\":3}"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:28.964398+00:00",
+   "step": "mcp prepare_submit_claim png 0ETH",
+   "detail": "HTTP 200 249 bytes ctype=application/json",
+   "ms": 889,
+   "ok": true,
+   "data": {
+    "status": 200,
+    "raw_head": "{\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"MCP error -32602: Input validation error: Invalid arguments for tool prepare_submit_claim: Invalid input at id\\nInvalid input at title\\nInvalid input at proofUri\"}],\"isError\":true},\"jsonrpc\":\"2.0\",\"id\":3}"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:29.667655+00:00",
+   "step": "mcp prepare_submit_claim HTML uri",
+   "detail": "HTTP None 46 bytes ctype=None",
+   "ms": 703,
+   "ok": false,
+   "data": {
+    "status": null,
+    "raw_head": "IncompleteRead: IncompleteRead(249 bytes read)"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:30.465526+00:00",
+   "step": "rpc gasPrice attempt1",
+   "detail": "HTTP 200 -> {'jsonrpc': '2.0', 'id': 1, 'result': '0x1312d00'}",
+   "ms": 798,
+   "ok": true,
+   "data": {
+    "resp": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x1312d00"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:31.367096+00:00",
+   "step": "rpc block",
+   "detail": "{'jsonrpc': '2.0', 'id': 1, 'result': '0x1fed487f'}",
+   "ms": 901,
+   "ok": true,
+   "data": {
+    "resp": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x1fed487f"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:32.178971+00:00",
+   "step": "rpc bountyCounter()",
+   "detail": "-> 0x00000000000000000000000000000000000000000000000000000000000000ac err=None",
+   "ms": 806,
+   "ok": true,
+   "data": {
+    "resp": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x00000000000000000000000000000000000000000000000000000000000000ac"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:33.165189+00:00",
+   "step": "rpc poidhNft()",
+   "detail": "-> None err=None",
+   "ms": 985,
+   "ok": true,
+   "data": {
+    "resp": null
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:34.065219+00:00",
+   "step": "rpc MIN_BOUNTY_AMOUNT()",
+   "detail": "-> 0x00000000000000000000000000000000000000000000000000038d7ea4c68000 err=None",
+   "ms": 899,
+   "ok": true,
+   "data": {
+    "resp": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x00000000000000000000000000000000000000000000000000038d7ea4c68000"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:34.902788+00:00",
+   "step": "rpc claimCounter()",
+   "detail": "-> 0x0000000000000000000000000000000000000000000000000000000000000305 err=None",
+   "ms": 837,
+   "ok": true,
+   "data": {
+    "resp": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000305"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:35.807920+00:00",
+   "step": "rpc bounties(171)",
+   "detail": "None",
+   "ms": 904,
+   "ok": true,
+   "data": {
+    "decoded": null,
+    "error": null
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:37.065408+00:00",
+   "step": "rpc bounties(351)",
+   "detail": "None",
+   "ms": 1256,
+   "ok": true,
+   "data": {
+    "decoded": null,
+    "error": {
+     "code": 3,
+     "message": "execution reverted",
+     "data": "0x"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:39.070018+00:00",
+   "step": "rpc votingClaim(171)",
+   "detail": "-> 0x0000000000000000000000000000000000000000000000000000000000000000",
+   "ms": 2004,
+   "ok": true,
+   "data": {
+    "resp": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:46.271627+00:00",
+   "step": "rpc bountyClaims boundary",
+   "detail": "index 7 error={'code': 3, 'message': 'execution reverted', 'data': '0x'}",
+   "ms": 969,
+   "ok": true,
+   "data": {
+    "index": 7,
+    "error": {
+     "code": 3,
+     "message": "execution reverted",
+     "data": "0x"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:46.271674+00:00",
+   "step": "rpc bountyClaims(171) walk",
+   "detail": "onchain claim ids=[766, 767, 768, 769, 770, 771, 772]",
+   "ms": 0,
+   "ok": true,
+   "data": {
+    "claim_ids": [
+     766,
+     767,
+     768,
+     769,
+     770,
+     771,
+     772
+    ]
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:46.273129+00:00",
+   "step": "calldata",
+   "detail": "createClaim(171) 676 bytes selector 0x83ffc9f2 desc 275 chars",
+   "ms": 0,
+   "ok": true,
+   "data": {
+    "selector": "0x83ffc9f2",
+    "bytes": 676
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:47.468869+00:00",
+   "step": "eth_call createClaim agent 0-ETH",
+   "detail": "result=None error=None",
+   "ms": 1195,
+   "ok": true,
+   "data": {
+    "from": "0x5FDBF2eFa1aDCb4A2C69156370e9F2974b06B075",
+    "resp": null
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:48.979471+00:00",
+   "step": "estimateGas createClaim agent 0-ETH",
+   "detail": "estimate=673285 error=None",
+   "ms": 1510,
+   "ok": true,
+   "data": {
+    "from": "0x5FDBF2eFa1aDCb4A2C69156370e9F2974b06B075",
+    "estimate_gas": 673285,
+    "error": null,
+    "cost_eth": 1.34657e-05,
+    "gas_price_wei": 20000000
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:49.899525+00:00",
+   "step": "eth_call createClaim dead addr",
+   "detail": "result=0x error=None",
+   "ms": 920,
+   "ok": true,
+   "data": {
+    "from": "0x000000000000000000000000000000000000dEaD",
+    "resp": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:50.765867+00:00",
+   "step": "estimateGas createClaim dead addr",
+   "detail": "estimate=673285 error=None",
+   "ms": 866,
+   "ok": true,
+   "data": {
+    "from": "0x000000000000000000000000000000000000dEaD",
+    "estimate_gas": 673285,
+    "error": null,
+    "cost_eth": 1.34657e-05,
+    "gas_price_wei": 20000000
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:51:52.705983+00:00",
+   "step": "eth price coingecko",
+   "detail": "HTTP 200 {\"ethereum\":{\"usd\":1476.71}}",
+   "ms": 1940,
+   "ok": true,
+   "data": {
+    "body": "{\"ethereum\":{\"usd\":1476.71}}"
+   }
+  }
+ ]
+}

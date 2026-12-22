@@ -1,0 +1,280 @@
+{
+ "generated_utc": "2026-12-22T10:55:22.250591+00:00",
+ "log": [
+  {
+   "t_utc": "2026-12-22T10:52:43.164566+00:00",
+   "step": "feed limit=20",
+   "detail": "HTTP None attempts=3 0 items under ? chains={} inProgress={} deadline_nonnull=0 arb351_in_feed=False",
+   "ms": 681,
+   "ok": false,
+   "data": {
+    "count": 0,
+    "chains": {},
+    "inProgress": {},
+    "deadline_nonnull": 0,
+    "attempts": 3,
+    "total_eth": 0.0,
+    "max_eth": 0,
+    "newest_created": null,
+    "oldest_created": null,
+    "keys": [],
+    "sample": []
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:52:56.476987+00:00",
+   "step": "feed limit=100",
+   "detail": "HTTP None attempts=3 0 items under ? chains={} inProgress={} deadline_nonnull=0 arb351_in_feed=False",
+   "ms": 1099,
+   "ok": false,
+   "data": {
+    "count": 0,
+    "chains": {},
+    "inProgress": {},
+    "deadline_nonnull": 0,
+    "attempts": 3,
+    "total_eth": 0.0,
+    "max_eth": 0,
+    "newest_created": null,
+    "oldest_created": null,
+    "keys": [],
+    "sample": []
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:53:09.470520+00:00",
+   "step": "feed limit=500",
+   "detail": "HTTP None attempts=3 0 items under ? chains={} inProgress={} deadline_nonnull=0 arb351_in_feed=False",
+   "ms": 1399,
+   "ok": false,
+   "data": {
+    "count": 0,
+    "chains": {},
+    "inProgress": {},
+    "deadline_nonnull": 0,
+    "attempts": 3,
+    "total_eth": 0.0,
+    "max_eth": 0,
+    "newest_created": null,
+    "oldest_created": null,
+    "keys": [],
+    "sample": []
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:53:21.367060+00:00",
+   "step": "skill.md",
+   "detail": "GET poidh.xyz/skill.md HTTP None 27 bytes attempts=3",
+   "ms": 1101,
+   "ok": false,
+   "data": {
+    "bytes": 27,
+    "head": "IncompleteRead partial=0B: "
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:53:34.470458+00:00",
+   "step": "indexer openapi",
+   "detail": "GET /openapi/doc HTTP None 230 bytes 0 paths",
+   "ms": 1039,
+   "ok": false,
+   "data": {
+    "paths": [],
+    "info": null
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:53:46.703936+00:00",
+   "step": "bounty arbitrum/351 full",
+   "detail": "HTTP None createdAt=None (?) inProgress=None claims=0 priceUsd=None",
+   "ms": 739,
+   "ok": false,
+   "data": {
+    "createdAt": null,
+    "inProgress": null,
+    "isCanceled": null,
+    "isVoting": null,
+    "deadline": null,
+    "priceUsd": null,
+    "issuer": null,
+    "claims": [],
+    "comments": 0
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:53:59.266917+00:00",
+   "step": "bounty base/1619 full",
+   "detail": "HTTP None createdAt=None (?) inProgress=None claims=0 priceUsd=None",
+   "ms": 1100,
+   "ok": false,
+   "data": {
+    "createdAt": null,
+    "inProgress": null,
+    "isCanceled": null,
+    "isVoting": null,
+    "deadline": null,
+    "priceUsd": null,
+    "issuer": null,
+    "claims": [],
+    "comments": 0
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:54:12.819901+00:00",
+   "step": "bounty base/1608 full",
+   "detail": "HTTP None createdAt=None (?) inProgress=None claims=0 priceUsd=None",
+   "ms": 1654,
+   "ok": false,
+   "data": {
+    "createdAt": null,
+    "inProgress": null,
+    "isCanceled": null,
+    "isVoting": null,
+    "deadline": null,
+    "priceUsd": null,
+    "issuer": null,
+    "claims": [],
+    "comments": 0
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:54:13.968851+00:00",
+   "step": "mcp initialize",
+   "detail": "HTTP 200 attempts=1 444B",
+   "ms": 1149,
+   "ok": true,
+   "data": {
+    "raw": "{\"result\":{\"protocolVersion\":\"2025-03-26\",\"capabilities\":{\"tools\":{\"listChanged\":true}},\"serverInfo\":{\"name\":\"poidh\",\"version\":\"0.1.0\"},\"instructions\":\"poidh (pics or it didn't happen) is an onchain bounty app on Ethereum, Arbitrum and Base. Use find_bounties and get_bounty to discover work, and prepare_* tools to build transactions the user signs in their own wallet. Full protocol guide: https://poidh.xyz/skill.md\"},\"jsonrpc\":\"2.0\",\"id\":1}"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:54:26.368685+00:00",
+   "step": "mcp tools/list",
+   "detail": "HTTP None attempts=3 27B",
+   "ms": 998,
+   "ok": false,
+   "data": {
+    "raw": "IncompleteRead partial=0B: "
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:54:26.368876+00:00",
+   "step": "mcp tools",
+   "detail": "0: []",
+   "ms": 0,
+   "ok": false,
+   "data": {
+    "schemas": {}
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:54:40.466859+00:00",
+   "step": "mcp find_bounties {}",
+   "detail": "HTTP None attempts=3 65B",
+   "ms": 1791,
+   "ok": false,
+   "data": {
+    "raw": "RemoteDisconnected: Remote end closed connection without response"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:54:52.564439+00:00",
+   "step": "mcp get_bounty {chain,id:351}",
+   "detail": "HTTP None attempts=3 27B",
+   "ms": 850,
+   "ok": false,
+   "data": {
+    "raw": "IncompleteRead partial=0B: "
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:55:01.865315+00:00",
+   "step": "mcp prepare_submit_claim png-uri 0ETH wallet",
+   "detail": "HTTP 200 attempts=3 5769B",
+   "ms": 1050,
+   "ok": true,
+   "data": {
+    "raw": "{\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\n  \\\"summary\\\": \\\"Submit a claim to bounty 351 on arbitrum.\\\",\\n  \\\"transaction\\\": {\\n    \\\"chainId\\\": 42161,\\n    \\\"to\\\": \\\"0x5555fa783936c260f77385b4e153b9725fef1719\\\",\\n    \\\"data\\\": \\\"0x83ffc9f200000000000000000000000000000000000000000000000000000000000000ab000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000001f4d75736520537061726b206669656c64207265706f7274202870726f62652900000000000000000000000000000000000000000000000000000000000000001f526561642d6f6e6c792070726f62652c206e6f74207375626d69747465642e00000000000000000000000000000000000000000000000000000000000000005468747470733a2f2f676167626538382e6769746875622e696f2f706f6964682d6167656e7469632d6f6e626f617264696e672d6669656c642d7265706f72742f636c61696d2d73637265656e73686f742e706e67000000000000000000000000\\\",\\n    \\\"value\\\": \\\"0x0\\\",\\n    \\\"valueWei\\\": \\\"0\\\",\\n    \\\"valueEth\\\": \\\"0\\\",\\n    \\\"functionName\\\": \\\"createClaim\\\",\\n    \\\"from\\\": \\\"0x5FDBF2eFa1aDCb4A2C69156370e9F2974b06B075\\\"\\n  },\\n  \\\"walletSendCalls\\\": {\\n    \\\"version\\\": \\\"2.0.0\\\",\\n    \\\"chainId\\\": \\\"0xa4b1\\\",\\n    \\\"from\\\": \\\"0x5FDBF2eFa1aDCb4A2C69156370e9F2974b06B075\\\",\\n    \\\"atomicRequired\\\": false,\\n    \\\"calls\\\": [\\n      {\\n        \\\"to\\\": \\\"0x5555fa783936c260f77385b4e153b9725fef1719\\\",\\n        \\\"data\\\": \\\"0x83ffc9f200000000000000000000000000000000000000000000000000000000000000ab000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000001f4d75736520537061726b206669656c64207265706f7274202870726f62652900000000000000000000000000000000000000000000000000000000000000001f526561642d6f6e6c792070726f62652c206e6f74207375626d69747465642e00000000000000000000000000000000000000000000000000000000000000005468747470733a2f2f676167626538382e6769746875622e696f2f706f6964682d6167656e7469632d6f6e626f617264696e672d6669656c642d7265706f72742f636c61696d2d73637265656e73686f742e706e67000000000000000000000000\\\",\\n        \\\"value\\\": \\\"0x0\\\"\\n      }\\n    ]\\n  },\\n  \\\"signUrl\\\": \\\"https://poidh.xyz/tx?action=submit_claim&chain=arbitrum&id=351&title=Muse+Spark+field+report+%28probe%29&description=Read-only+probe%2C+not+submitted.&proofUri=https%3A%2F%2Fgagbe88.github.io%2Fpoidh-agentic-onboarding-field-report%2Fclaim-screenshot.png\\\",\\n  \\\"simulation\\\": {\\n    \\\"ok\\\": true,\\n    \\\"from\\\": \\\"0x5FDBF2eFa1aDCb4A2C69156370e9F2974b06B075\\\"\\n  },\\n  \\\"afterSigning\\\": \\\"https://poidh.xyz/arbitrum/bounty/351\\\",\\n  \\\"note\\\": \\\"Unsigned transaction. Sign and send it with the user\u2019s own wallet (eth_sendTransaction or wallet_sendCalls), or send the user signUrl to review and approve it on poidh.xyz with the wallet they already use there. poidh never holds keys.\\\"\\n}\"}],\"structuredContent\":{\"summary\":\"Submit a claim to bounty 351 on arbitrum.\",\"transaction\":{\"chainId\":42161,\"to\":\"0x5555fa783936c260f77385b4e153b9725fef1719\",\"data\":\"0x83ffc9f200000000000000000000000000000000000000000000000000000000000000ab000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000001f4d75736520537061726b206669656c64207265706f7274202870726f62652900000000000000000000000000000000000000000000000000000000000000001f526561642d6f6e6c792070726f62652c206e6f74207375626d69747465642e00000000000000000000000000000000000000000000000000000000000000005468747470733a2f2f676167626538382e6769746875622e696f2f706f6964682d6167656e7469632d6f6e626f617264696e672d6669656c642d7265706f72742f636c61696d2d73637265656e73686f742e706e67000000000000000000000000\",\"value\":\"0x0\",\"valueWei\":\"0\",\"valueEth\":\"0\",\"functionName\":\"createClaim\",\"from\":\"0x5FDBF2eFa1aDCb4A2C69156370e9F2974b06B075\"},\"walletSendCalls\":{\"version\":\"2.0.0\",\"chainId\":\"0xa4b1\",\"from\":\"0x5FDBF2eFa1aDCb4A2C69156370e9F2974b06B075\",\"atomicRequired\":false,\"calls\":[{\"to\":\"0x5555fa783936c260f77385b4e153b9725fef1719\",\"data\":\"0x83ffc9f200000000000000000000000000000000000000000000000000000000000000ab000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000001f4d75736520537061726b206669656c64207265706f7274202870726f62652900000000000000000000000000000000000000000000000000000000000000001f526561642d6f6e6c792070726f62652c206e6f74207375626d69747465642e00000000000000000000000000000000000000000000000000000000000000005468747470733a2f2f676167626538382e6769746875622e696f2f706f6964682d6167656e7469632d6f6e626f617264696e672d6669656c642d7265706f72742f636c61696d2d73637265656e73686f742e706e67000000000000000000000000\",\"value\":\"0x0\"}]},\"signUrl\":\"https://poidh.xyz/tx?action=submit_claim&chain=arbitrum&id=351&title=Muse+Spark+field+report+%28probe%29&description=Read-only+probe%2C+not+submitted.&proofUri=https%3A%2F%2Fgagbe88.github.io%2Fpoidh-agentic-onboarding-field-report%2Fclaim-screenshot.png\",\"simulation\":{\"ok\":true,\"from\":\"0x5FDBF2eFa1aDCb4A2C69156370e9F2974b06B075\"},\"afterSigning\":\"https://poidh.xyz/arbitrum/bounty/351\",\"note\":\"Unsigned transaction. Sign and send it with the user\u2019s own wallet (eth_sendTransaction or wallet_sendCalls), or send the user signUrl to review and approve it on poidh.xyz with the wallet they already use there. poidh never holds keys.\"}},\"jsonrpc\":\"2.0\",\"id\":3}"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:55:14.665134+00:00",
+   "step": "mcp prepare_submit_claim HTML-uri 0ETH wallet",
+   "detail": "HTTP None attempts=3 65B",
+   "ms": 1197,
+   "ok": false,
+   "data": {
+    "raw": "RemoteDisconnected: Remote end closed connection without response"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:55:15.575576+00:00",
+   "step": "mcp prepare_submit_claim garbage-uri",
+   "detail": "HTTP 200 attempts=1 334B",
+   "ms": 910,
+   "ok": true,
+   "data": {
+    "raw": "{\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"MCP error -32602: Input validation error: Invalid arguments for tool prepare_submit_claim: Invalid input at proofUri\\nUse an https:// link on a public domain (no login or IP address), or an ipfs:// or ar:// link with a real content id at proofUri\"}],\"isError\":true},\"jsonrpc\":\"2.0\",\"id\":3}"
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:55:16.396397+00:00",
+   "step": "rpc bounties(171)",
+   "detail": "attempts=1 {'id': 171, 'issuer': '0x10fc964ef70c8467cd8c53e9ed9347422adf96a8', 'name': \"Put poidh's agentic onboarding to the test \ud83d\udd79\ufe0f\", 'amount_wei': 2000000000000000, 'claimer': '0x0000000000000000000000000000000000000000', 'createdAt': 1797887097, 'word7': 0}",
+   "ms": 820,
+   "ok": true,
+   "data": {
+    "decoded": {
+     "id": 171,
+     "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+     "name": "Put poidh's agentic onboarding to the test \ud83d\udd79\ufe0f",
+     "amount_wei": 2000000000000000,
+     "claimer": "0x0000000000000000000000000000000000000000",
+     "createdAt": 1797887097,
+     "word7": 0
+    },
+    "error": null
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:55:17.265270+00:00",
+   "step": "rpc poidhNft()",
+   "detail": "-> 0x00000000000000000000000027e117cc9a8da363442e7bd0618939e3eeeacf6a",
+   "ms": 867,
+   "ok": true,
+   "data": {
+    "resp": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x00000000000000000000000027e117cc9a8da363442e7bd0618939e3eeeacf6a"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:55:20.465283+00:00",
+   "step": "eth_call createClaim agent 0ETH",
+   "detail": "attempts=2 result='0x' error=None",
+   "ms": 1045,
+   "ok": true,
+   "data": {
+    "resp": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x"
+    }
+   }
+  },
+  {
+   "t_utc": "2026-12-22T10:55:22.249993+00:00",
+   "step": "estimateGas+gasPrice",
+   "detail": "estimate=673285 gasPrice=20000000 wei (0.02 gwei) cost_eth=1.34657e-05",
+   "ms": 1001,
+   "ok": true,
+   "data": {
+    "estimate": 673285,
+    "gas_price_wei": 20000000,
+    "cost_eth": 1.34657e-05
+   }
+  }
+ ]
+}
